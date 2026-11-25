@@ -1,0 +1,28 @@
+{
+  "name": "bookkeeping-mcp-server",
+  "version": "1.0.0",
+  "description": "Local-first MCP server for small-business bookkeeping: income, expenses, categories, and tax-ready summaries queryable via stdio.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "bookkeeping-mcp-server": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "bookkeeping",
+    "accounting",
+    "small-business",
+    "local-first",
+    "stdio"
+  ],
+  "author": "Asdale Dynamics, LLC",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  }
+}
